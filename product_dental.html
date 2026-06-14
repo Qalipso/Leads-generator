@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Argentina dental leads, scored by automation potential. Real, verified, ready for outreach.">
+<title>BUSCAR LATAM — Argentina Dental Leads, Scored</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f5f4ef;
+    --paper-2:#efeee8;
+    --card:#ffffff;
+    --ink:#13130f;
+    --muted:#6c6a62;
+    --faint:#9a988e;
+    --line:#e0ded4;
+    --line-strong:#c9c6b9;
+    --accent:#0d6a4a;
+    --accent-ink:#0a5239;
+    --accent-soft:#e6efe9;
+    --amber:#9a6a12;
+    --amber-soft:#f3ecdd;
+    --blue:#2f5bd0;
+    --blue-soft:#e7ecfa;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --disp:'Space Grotesk','Inter',sans-serif;
+    --mono:'IBM Plex Mono','SF Mono',Menlo,monospace;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .mono{font-family:var(--mono)}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500}
+  h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.02em;line-height:1.05}
+  h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+  h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+  h3{font-size:1.05rem;letter-spacing:-.01em}
+  p{color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--sans);font-weight:600;font-size:.95rem;
+       padding:13px 22px;border-radius:7px;border:1px solid var(--ink);transition:.15s}
+  .btn-fill{background:var(--ink);color:var(--paper)}
+  .btn-fill:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+  /* top bar */
+  nav{position:sticky;top:0;z-index:50;background:rgba(245,244,239,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--mono);font-weight:600;font-size:.95rem;letter-spacing:.02em;display:flex;align-items:center;gap:9px}
+  .brand .glyph{width:22px;height:22px;border-radius:6px;background:var(--accent);position:relative;flex:none}
+  .brand .glyph::after{content:"";position:absolute;inset:5px 6px 6px 5px;border:2.5px solid var(--paper);border-radius:50%;border-bottom-color:transparent;transform:rotate(-45deg)}
+  nav .btn{padding:9px 16px}
+
+  /* hero */
+  header{padding:84px 0 28px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{margin:18px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero .sub{font-size:1.18rem;color:#4a483f;max-width:30em}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .hero .micro{margin-top:18px;font-family:var(--mono);font-size:.78rem;color:var(--faint);letter-spacing:.02em}
+
+  /* hero data card */
+  .datacard{background:var(--card);border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(20,20,15,.4)}
+  .datacard .dc-head{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--paper-2)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--line-strong)}
+  .dc-title{margin-left:8px;font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+  .dc-rows{padding:6px 0}
+  .dc-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--paper-2)}
+  .dc-row:last-child{border-bottom:none}
+  .dc-row .nm{font-size:.92rem;font-weight:500}
+  .dc-row .ct{font-family:var(--mono);font-size:.7rem;color:var(--faint)}
+  .chip{font-family:var(--mono);font-weight:600;font-size:.82rem;width:30px;height:26px;display:grid;place-items:center;border-radius:6px}
+  .s5{background:var(--accent);color:#fff}
+  .s4{background:var(--accent-soft);color:var(--accent-ink);border:1px solid #bcd8c9}
+  .s3{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
+  .s2{background:var(--paper-2);color:var(--faint);border:1px solid var(--line)}
+
+  /* strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .stat{padding:34px 28px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:none;padding-left:0}
+  .stat .n{font-family:var(--disp);font-weight:700;font-size:2.4rem;letter-spacing:-.03em}
+  .stat .l{font-weight:600;margin-top:2px}
+  .stat .d{font-size:.9rem;color:var(--muted);margin-top:4px}
+
+  /* section */
+  section{padding:88px 0}
+  .lead{max-width:34em;color:#4a483f;font-size:1.08rem;margin-top:14px}
+
+  /* two layers */
+  .layers{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .panel h3{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+  .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:5px}
+  .tag-gray{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
+  .tag-green{background:var(--accent-soft);color:var(--accent-ink);border:1px solid #bcd8c9}
+  .flist{list-style:none}
+  .flist li{display:flex;gap:11px;padding:8px 0;border-top:1px dashed var(--line);font-size:.96rem;color:#3c3a33}
+  .flist li:first-child{border-top:none}
+  .flist li::before{content:"›";color:var(--accent);font-family:var(--mono);font-weight:600}
+
+  /* table */
+  .tablewrap{margin-top:30px;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;background:var(--card)}
+  .tbar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--paper-2);font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+  .scroll{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;min-width:940px;font-size:.85rem}
+  th{font-family:var(--mono);font-weight:500;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0;background:var(--card)}
+  td{padding:12px 14px;border-bottom:1px solid var(--paper-2);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td.c{text-align:center}
+  .tname{font-weight:600}
+  .tsig{color:var(--muted);font-size:.8rem;max-width:230px}
+  .tang{color:#3c3a33;font-size:.8rem;max-width:300px}
+  .yn{font-family:var(--mono);font-size:.74rem;color:var(--faint)}
+  .yn.y{color:var(--accent)}
+  .chip-sm{font-family:var(--mono);font-weight:600;font-size:.78rem;padding:3px 7px;border-radius:5px}
+
+  /* pricing */
+  .price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:44px auto 0;max-width:760px;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;background:var(--card)}
+  .tier{padding:28px 24px;border-left:1px solid var(--line)}
+  .tier:first-child{border-left:none}
+  .tier.feat{background:var(--paper-2)}
+  .tier .rib{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .tier h3{margin:0}
+  .tier .sc{font-size:.82rem;color:var(--muted);margin:4px 0 16px;min-height:2.4em}
+  .tier .amt{font-family:var(--disp);font-weight:700;font-size:2rem;letter-spacing:-.03em}
+  .tier .amt small{font-family:var(--mono);font-size:.7rem;color:var(--faint);font-weight:500}
+  .tier .tl{list-style:none;margin:16px 0 22px}
+  .tier .tl li{font-size:.86rem;color:#3c3a33;padding:5px 0;display:flex;gap:8px}
+  .tier .tl li::before{content:"+";color:var(--accent);font-family:var(--mono)}
+  .tier .btn{width:100%;justify-content:center;padding:11px}
+
+  /* faq */
+  details{border-top:1px solid var(--line);padding:6px 0}
+  details summary{cursor:pointer;list-style:none;font-family:var(--disp);font-weight:600;font-size:1.02rem;padding:18px 40px 18px 0;position:relative}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--mono);color:var(--accent);font-size:1.3rem}
+  details[open] summary::after{content:"–"}
+  details p{padding-bottom:18px;max-width:54em}
+
+  .attrib{margin-top:36px;font-family:var(--mono);font-size:.74rem;color:var(--faint);line-height:1.7;border-top:1px solid var(--line);padding-top:18px}
+  .attrib a{color:var(--muted);text-decoration:underline}
+
+  footer{border-top:1px solid var(--line-strong);padding:40px 0 56px;background:var(--paper-2)}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
+  footer .fb{font-family:var(--mono);font-size:.8rem;color:var(--muted);line-height:1.7}
+
+  .center{text-align:center}
+  .center .lead{margin:14px auto 0}
+
+  @media(max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .strip .wrap{grid-template-columns:1fr}
+    .stat{border-left:none;border-top:1px solid var(--line);padding-left:0}
+    .stat:first-child{border-top:none}
+    .layers,.price-grid{grid-template-columns:1fr}
+    .tier{border-left:none;border-top:1px solid var(--line)}
+    .tier:first-child{border-top:none}
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1436780568466330'); fbq('track', 'PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1436780568466330&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="glyph"></span>BUSCAR&nbsp;LATAM</a>
+    <div style="display:flex;gap:16px;align-items:center">
+      <a href="index.html" style="font-family:var(--mono);font-size:.8rem;color:var(--muted)">← all products</a>
+      <a class="btn btn-fill" href="#pricing" data-gumroad>Get the pack →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero">
+        <span class="eyebrow">Product · Dental clinics · LATAM</span>
+        <h1>Dental leads that tell you <em>who to call</em> and <em>what to say</em>.</h1>
+        <p class="sub">Not a contact dump. Dental clinics across Latin America, scored by automation potential — with the manual-process signals we found and a ready-to-send opener for your first message. Argentina is live now; more markets rolling out.</p>
+        <div class="cta">
+          <a class="btn btn-fill" href="#pricing" data-gumroad>Get the pack →</a>
+          <a class="btn btn-ghost" href="#preview">See the sample</a>
+        </div>
+        <div class="micro">596 records · 135 with public contact + angle · 595 with city · CSV + README</div>
+      </div>
+
+      <div class="datacard" aria-hidden="true">
+        <div class="dc-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dc-title">ar_dental_leads.csv — sorted by automation_score</span></div>
+        <div class="dc-rows">
+          <div class="dc-row"><div><div class="nm">Alta Odontología</div><div class="ct">CABA · no website · phone-only</div></div><span class="chip s5">5</span></div>
+          <div class="dc-row"><div><div class="nm">Dental Page</div><div class="ct">Posadas · 3 phone lines</div></div><span class="chip s5">5</span></div>
+          <div class="dc-row"><div><div class="nm">C. O. Chacabuco</div><div class="ct">S.A. de Giles · WhatsApp only, no site</div></div><span class="chip s4">4</span></div>
+          <div class="dc-row"><div><div class="nm">ABC Odontología</div><div class="ct">Bahía Blanca · site + phone + IG · equipped</div></div><span class="chip s2">2</span></div>
+          <div class="dc-row"><div><div class="nm">Lucent</div><div class="ct">Buenos Aires · already on calu.app</div></div><span class="chip s2">2</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STAT STRIP -->
+<div class="strip">
+  <div class="wrap">
+    <div class="stat"><div class="n">596</div><div class="l">dental clinics mapped</div><div class="d">Every dentist in Argentina, 595 with city — collected fresh from OpenStreetMap.</div></div>
+    <div class="stat"><div class="n">135</div><div class="l">with public contact</div><div class="d">Phone, website or Instagram — each with an automation score and a Spanish outreach angle.</div></div>
+    <div class="stat"><div class="n">94</div><div class="l">phone-only, prime targets</div><div class="d">Reachable but zero digital presence — the clearest automation opportunity.</div></div>
+  </div>
+</div>
+
+<!-- WHAT'S INSIDE -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">What's inside</span>
+    <h2>Two layers: identity, then intelligence.</h2>
+    <p class="lead">The identity layer is real, verifiable business data. The intelligence layer is the work — the part that tells you which clinic to message first and why.</p>
+    <div class="layers">
+      <div class="panel">
+        <h3>Identity <span class="tag tag-gray">OpenStreetMap · ODbL</span></h3>
+        <ul class="flist">
+          <li>Business name</li>
+          <li>Country · city · vertical</li>
+          <li>Website · phone · Instagram</li>
+          <li>Verifiable source URL</li>
+          <li>Collection date</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Intelligence <span class="tag tag-green">Our analysis</span></h3>
+        <ul class="flist">
+          <li>Website quality (1–5)</li>
+          <li>Manual-process signals</li>
+          <li>Automation score (1–5)</li>
+          <li>Suggested outreach angle <span class="yn">— in Spanish, ready to send</span></li>
+          <li>Manually cross-checked against public sources</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREVIEW -->
+<section id="preview" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Live sample</span>
+    <h2>11 real clinics, scored.</h2>
+    <p class="lead">Manually verified (Jun 2026), sorted by automation opportunity — highest first. This is exactly what ships, just a slice.</p>
+    <div style="background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:18px 20px;margin:22px 0 4px;font-size:.95rem;color:#3c3a33;max-width:62em">
+      <strong>The score measures automation opportunity, not business quality.</strong>
+      A higher score means the clinic is <em>easier to pitch</em> — it's reachable by phone or location, but missing a website, WhatsApp, Instagram, or a modern booking flow.
+      <div style="display:grid;gap:7px;margin-top:14px;font-family:var(--mono);font-size:.78rem;color:var(--muted)">
+        <span><b class="chip-sm s5">5</b>&nbsp; Highest gap — reachable, but no site / IG / WhatsApp</span>
+        <span><b class="chip-sm s4">4</b>&nbsp; Strong — phone &amp;/or social, no website</span>
+        <span><b class="chip-sm s3">3</b>&nbsp; Moderate — has a site, but weak / old / partial</span>
+        <span><b class="chip-sm s2">2</b>&nbsp; Already equipped — site + phone + social</span>
+        <span><b class="chip-sm s2">1</b>&nbsp; Low reach — no contact / too little data</span>
+      </div>
+    </div>
+    <div class="tablewrap">
+      <div class="tbar"><span>preview — argentina / dental / 11 of 135 qualified</span><span>automation_opportunity_score ↓</span></div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Clinic</th><th>City</th><th class="c">Web</th><th class="c">IG</th>
+              <th>Manual-process signals</th><th class="c">Opp.</th><th>Outreach angle <span style="text-transform:none">(ES)</span></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="micro" style="margin-top:14px">The full pack includes every verified dental clinic in Argentina with these same fields.</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="padding-top:0">
+  <div class="wrap center">
+    <span class="eyebrow">Pricing</span>
+    <h2>Pick your scope.</h2>
+    <p class="lead">Buy the atom to test, scale up by vertical or country.</p>
+  </div>
+  <div class="wrap">
+    <div class="price-grid">
+      <div class="tier">
+        <span class="rib">Free</span>
+        <h3>20-row sample</h3>
+        <div class="sc">See the exact format and scoring before you buy.</div>
+        <div class="amt">$0 <small>USD</small></div>
+        <ul class="tl"><li>20 real clinics, scored</li><li>Spanish outreach angle each</li><li>CSV + README</li></ul>
+        <a class="btn btn-ghost" href="https://latambusiness.gumroad.com/l/ar-dental-sample" target="_blank" rel="noopener">Get the free sample</a>
+      </div>
+      <div class="tier feat">
+        <span class="rib">Full pack · launch price</span>
+        <h3>Argentina dental</h3>
+        <div class="sc">The complete dataset, ready to work.</div>
+        <div class="amt">$19 <small>USD</small></div>
+        <ul class="tl"><li>596 records · 135 with contact</li><li>94 phone-only, high-opportunity</li><li>full + qualified + sample + README</li></ul>
+        <a class="btn btn-fill" href="https://latambusiness.gumroad.com/l/ar-dental" target="_blank" rel="noopener">Get the pack</a>
+      </div>
+    </div>
+    <p class="micro center" style="margin-top:18px">Payments via Gumroad · 7-day refund</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap" style="max-width:820px">
+    <span class="eyebrow">FAQ</span>
+    <h2 style="margin-bottom:18px">Questions.</h2>
+    <details open>
+      <summary>Where does the data come from? Is reselling it legal?</summary>
+      <p>Each business's identity comes from OpenStreetMap (ODbL license), which allows redistribution with attribution. The intelligence layer — scores, signals, angles — is our own analysis. We don't resell third-party databases with restrictive terms.</p>
+    </details>
+    <details>
+      <summary>Why sell to agencies, not the clinics?</summary>
+      <p>Because you have the budget and a clear ROI: a single closed automation client pays for this list many times over. The clinic is your customer; we save you the prospecting hours.</p>
+    </details>
+    <details>
+      <summary>How fresh is the data?</summary>
+      <p>It's collected on demand when the pack is built, and every row carries a date. Generic contacts decay ~22%/year — the value is in freshness, not volume.</p>
+    </details>
+    <details>
+      <summary>Is the angle ready to send?</summary>
+      <p>Yes — a Spanish sentence tied to a concrete gap in the business (e.g. "bookings only via DM"). A starting point for your cold message, not a generic template.</p>
+    </details>
+    <details>
+      <summary>Delivery format?</summary>
+      <p>A downloadable CSV, ready to import into your CRM, spreadsheet or outreach tool.</p>
+    </details>
+    <div class="attrib">
+      Business location data © OpenStreetMap contributors, ODbL — <a href="https://www.openstreetmap.org/copyright" target="_blank">openstreetmap.org/copyright</a><br>
+      Intelligence layer (scores, signals, angles) is original analysis.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fb"><strong style="font-family:var(--disp);font-size:1rem;color:var(--ink)">BUSCAR LATAM</strong><br>Lead intelligence for agencies & consultants.</div>
+    <div class="fb">© 2026 · Location data © OpenStreetMap (ODbL)<br>Built for people who sell automation in LATAM.</div>
+  </div>
+</footer>
+
+<script>
+/* PREVIEW DATA — replace with score_leads.py output.
+   [name, city, web(0/1), ig(0/1), website_quality, signals, automation_score, angle(ES)] */
+const PREVIEW = [
+  ["Alta Odontología","CABA",0,0,1,"no website on file; 3.4★/38 reviews; no online booking",5,"No tenés web: quien te busca desde el celular no encuentra dónde reservar; una landing con agenda online capta esa demanda hoy perdida."],
+  ["Dental Page","Posadas",0,0,1,"no site; 3 separate phone lines; bookings 100% by phone",5,"Manejás 3 números a mano — un único punto de reservas en WhatsApp con agenda ordena todo y no se te escapa ningún turno."],
+  ["Consultorio Odontológico Chacabuco","San Andrés de Giles",1,0,1,"only a WhatsApp link + Instagram; no online booking",4,"Toda la reserva pasa por WhatsApp manual; un bot que agenda solo te libera horas de recepción cada semana."],
+  ["Dens Odontología","Cipolletti",0,1,1,"unconfirmed (low online footprint); OSM shows Instagram only",4,"Sin web ni agenda dependés del DM; una página simple con reservas trabaja de noche cuando vos no estás."],
+  ["ABC Odontología","Bahía Blanca",1,1,3,"has a site + WhatsApp; 4.0★/31; no visible online booking",2,"Ya tenés sitio, pero la reserva sigue por WhatsApp; sumar agenda online y recordatorios automáticos baja inasistencias sin más personal."],
+  ["Neodental","CABA",1,0,3,"established clinic, own site; 4.4★/337; no visible online booking",3,"Tenés volumen y sitio propio; el hueco está en automatizar recordatorios y reactivación de pacientes para reducir ausencias."],
+  ["CREAR Odontólogos","CABA",1,0,3,"center with site (surgery+aesthetics+dental); 4.6★/76; no booking",3,"Centro con buena reputación pero sin agenda online; conectar reservas y recordatorios automáticos convierte más consultas en turnos."],
+  ["Art Dental","Paso del Rey",1,0,2,"same phone listed with a site (other name); no clear online booking",3,"Tu presencia está dispersa entre fichas; unificar en una web con agenda online evita perder pacientes que no te encuentran."],
+  ["Urquiza Dental","CABA",1,0,3,"own site; 4.6★/369; no confirmed online booking",3,"Tenés buena web y reputación; sumarle reservas online y recordatorios automáticos sube turnos confirmados sin más personal."],
+  ["Dental Total","Boulogne Sur Mer",1,0,4,"established chain (0800 + site), multiple branches; likely has systems",3,"Como cadena ya tenés infraestructura; el margen está en automatizar recordatorios y seguimiento post-turno entre sucursales."],
+  ["Lucent","Buenos Aires",1,1,4,"already uses online booking (calu.app); 5.0★/25",2,"Ya tenés reservas online; el próximo paso es automatizar recordatorios y reactivación para recuperar pacientes inactivos."]
+];
+const cls=s=>s>=5?'s5':s>=4?'s4':s>=3?'s3':'s2';
+const yn=v=>v? '<span class="yn y">yes</span>' : '<span class="yn">—</span>';
+document.getElementById('tbody').innerHTML = PREVIEW.slice().sort((a,b)=>b[6]-a[6]).map(r=>{
+  const [n,c,w,ig,wq,sig,au,an]=r;
+  return `<tr>
+    <td class="tname">${n}</td>
+    <td class="yn">${c}</td>
+    <td class="c">${yn(w)}</td>
+    <td class="c">${yn(ig)}</td>
+    <td class="tsig">${sig}</td>
+    <td class="c"><span class="chip-sm ${cls(au)}">${au}</span></td>
+    <td class="tang">${an}</td>
+  </tr>`;
+}).join('');
+</script>
+
+<script>
+/* Track clicks to Gumroad: free sample = Lead, paid pack = InitiateCheckout */
+document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(!window.fbq) return;
+    if(a.href.indexOf('ar-dental-sample')>-1) fbq('track','Lead');
+    else fbq('track','InitiateCheckout');
+  });
+});
+</script>
+</body>
+</html>

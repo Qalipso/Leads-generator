@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BUSCAR LATAM — scored, verified lead lists for agencies and consultants who sell to LATAM small businesses.">
+<title>BUSCAR LATAM — Lead Intelligence for Latin America</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f5f4ef;--paper-2:#efeee8;--card:#ffffff;
+    --ink:#13130f;--muted:#6c6a62;--faint:#9a988e;
+    --line:#e0ded4;--line-strong:#c9c6b9;
+    --accent:#0d6a4a;--accent-ink:#0a5239;--accent-soft:#e6efe9;
+    --amber:#9a6a12;--amber-soft:#f3ecdd;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --disp:'Space Grotesk','Inter',sans-serif;
+    --mono:'IBM Plex Mono','SF Mono',Menlo,monospace;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500}
+  h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.02em;line-height:1.05}
+  h1{font-size:clamp(2.6rem,6vw,4.7rem)}
+  h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+  h3{font-size:1.1rem;letter-spacing:-.01em}
+  p{color:var(--muted)}
+  .lead{max-width:34em;color:#4a483f;font-size:1.1rem;margin-top:14px}
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--sans);font-weight:600;font-size:.95rem;
+       padding:13px 22px;border-radius:7px;border:1px solid var(--ink);transition:.15s}
+  .btn-fill{background:var(--ink);color:var(--paper)}
+  .btn-fill:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(245,244,239,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--mono);font-weight:600;font-size:.95rem;letter-spacing:.02em;display:flex;align-items:center;gap:9px}
+  .brand .glyph{width:22px;height:22px;border-radius:6px;background:var(--accent);position:relative;flex:none}
+  .brand .glyph::after{content:"";position:absolute;inset:5px 6px 6px 5px;border:2.5px solid var(--paper);border-radius:50%;border-bottom-color:transparent;transform:rotate(-45deg)}
+  nav .links{display:flex;gap:22px;align-items:center;font-family:var(--mono);font-size:.82rem;color:var(--muted)}
+  nav .btn{padding:9px 16px}
+
+  header{padding:96px 0 40px}
+  .hero .sub{font-size:1.2rem;color:#4a483f;max-width:32em;margin-top:22px}
+  .hero h1{margin-top:18px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .micro{font-family:var(--mono);font-size:.78rem;color:var(--faint);margin-top:18px}
+
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .stat{padding:30px 28px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:none;padding-left:0}
+  .stat .n{font-family:var(--disp);font-weight:700;font-size:2rem;letter-spacing:-.03em}
+  .stat .d{font-size:.92rem;color:var(--muted);margin-top:2px}
+
+  section{padding:90px 0}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;counter-reset:s}
+  .step{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .step::before{content:"0" counter(s);font-family:var(--mono);font-size:.8rem;color:var(--accent);font-weight:600}
+  .step h3{margin:14px 0 8px}
+  .step p{font-size:.95rem}
+
+  .cat-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px}
+  .catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .pcard{background:var(--card);border:1px solid var(--line-strong);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px;transition:.15s;position:relative}
+  .pcard.live:hover{transform:translateY(-2px);box-shadow:0 14px 30px -22px rgba(20,20,15,.5);border-color:var(--accent)}
+  .pcard .top{display:flex;justify-content:space-between;align-items:center}
+  .pcard h3{font-size:1.15rem}
+  .pcard p{font-size:.9rem;flex:1}
+  .pill{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:999px;font-weight:600}
+  .pill-live{background:var(--accent-soft);color:var(--accent-ink);border:1px solid #bcd8c9}
+  .pill-soon{background:var(--paper-2);color:var(--faint);border:1px solid var(--line)}
+  .pcard .go{font-family:var(--mono);font-size:.82rem;color:var(--accent);font-weight:600;margin-top:6px}
+  .pcard.soon{opacity:.72}
+  .pcard.soon .go{color:var(--faint)}
+
+  .why{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+  .wcard{border-top:2px solid var(--accent);padding-top:18px}
+  .wcard h3{margin-bottom:6px}
+  .wcard p{font-size:.95rem}
+
+  .ctaband{background:var(--ink);color:var(--paper);border-radius:16px;padding:54px 40px;text-align:center;margin-top:10px}
+  .ctaband h2{color:var(--paper)}
+  .ctaband p{color:#c9c7bd;max-width:34em;margin:14px auto 0}
+  .ctaband .btn-fill{background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:26px}
+  .ctaband .btn-fill:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  footer{border-top:1px solid var(--line-strong);padding:40px 0 56px;background:var(--paper-2)}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
+  footer .fb{font-family:var(--mono);font-size:.8rem;color:var(--muted);line-height:1.7}
+
+  @media(max-width:880px){
+    .strip .wrap{grid-template-columns:1fr}
+    .stat{border-left:none;border-top:1px solid var(--line);padding-left:0}
+    .stat:first-child{border-top:none}
+    .steps,.catalog,.why{grid-template-columns:1fr}
+    nav .links{display:none}
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1436780568466330'); fbq('track', 'PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1436780568466330&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="glyph"></span>BUSCAR&nbsp;LATAM</a>
+    <div class="links">
+      <a href="#catalog">Products</a>
+      <a href="#how">How it works</a>
+      <a class="btn btn-fill" href="#catalog">Browse →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="wrap hero" style="display:flex;gap:44px;align-items:center;flex-wrap:wrap">
+    <a href="https://latambusiness.gumroad.com/l/ar-dental-sample" target="_blank" rel="noopener" aria-label="Get the free sample" style="order:2;flex:none;transform:rotate(9deg);transition:transform .2s ease" onmouseover="this.style.transform='rotate(0deg) scale(1.05)'" onmouseout="this.style.transform='rotate(-9deg)'">
+      <svg width="158" height="158" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" style="display:block;filter:drop-shadow(0 12px 16px rgba(8,55,37,.5))">
+        <defs>
+          <radialGradient id="starg" cx="38%" cy="30%" r="80%">
+            <stop offset="0%" stop-color="#3ee0a3"/>
+            <stop offset="55%" stop-color="#0d8a5a"/>
+            <stop offset="100%" stop-color="#064d34"/>
+          </radialGradient>
+        </defs>
+        <polygon points="110.0,6.0 125.6,31.5 149.8,13.9 154.4,43.5 183.5,36.5 176.5,65.6 206.1,70.2 188.5,94.4 214.0,110.0 188.5,125.6 206.1,149.8 176.5,154.4 183.5,183.5 154.4,176.5 149.8,206.1 125.6,188.5 110.0,214.0 94.4,188.5 70.2,206.1 65.6,176.5 36.5,183.5 43.5,154.4 13.9,149.8 31.5,125.6 6.0,110.0 31.5,94.4 13.9,70.2 43.5,65.6 36.5,36.5 65.6,43.5 70.2,13.9 94.4,31.5" fill="url(#starg)" stroke="#0a5e40" stroke-width="2.5" stroke-linejoin="round"/>
+        <text x="110" y="93" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-weight="700" font-size="31" fill="#fff" letter-spacing="1">FREE</text>
+        <text x="110" y="123" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-weight="700" font-size="27" fill="#fff" letter-spacing=".5">SAMPLE</text>
+        <text x="110" y="147" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-weight="500" font-size="12" fill="#cdf6e3">20 leads · free</text>
+      </svg>
+    </a>
+    <div style="order:1;flex:1;min-width:320px">
+    <span class="eyebrow">Lead intelligence · Latin America</span>
+    <h1>The leads behind every <em>local business</em> you sell to.</h1>
+    <p class="sub">BUSCAR LATAM builds scored, verified lead lists of LATAM small businesses — for the agencies, consultants and freelancers who sell them automation, marketing and software. Skip the prospecting. Start with who's worth calling.</p>
+    <div class="cta">
+      <a class="btn btn-fill" href="#catalog">Browse the catalog →</a>
+      <a class="btn btn-ghost" href="#how">How it works</a>
+    </div>
+    <div class="micro">Built on open data · scored by us · ready for your CRM</div>
+    </div>
+  </div>
+</header>
+
+<!-- STAT STRIP -->
+<div class="strip">
+  <div class="wrap">
+    <div class="stat"><div class="n">596</div><div class="d">dental clinics in Argentina — 135 with public contact, scored.</div></div>
+    <div class="stat"><div class="n">13 fields</div><div class="d">Identity + intelligence on every lead.</div></div>
+    <div class="stat"><div class="n">Scored, not raw</div><div class="d">Every lead ranked by opportunity, with an angle.</div></div>
+  </div>
+</div>
+
+<!-- FREE SAMPLE -->
+<a id="sample"></a>
+<style>
+  @media(max-width:760px){.sample-band{grid-template-columns:1fr !important;padding:34px 24px !important}}
+</style>
+<section style="padding:56px 0 0">
+  <div class="wrap">
+    <div class="sample-band" style="background:linear-gradient(135deg,#0d6a4a 0%,#0a8f60 100%);color:#fff;border-radius:18px;padding:46px 42px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center;box-shadow:0 26px 55px -30px rgba(13,106,74,.7)">
+      <div>
+        <span style="font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#c4f0db">★ Free sample</span>
+        <h2 style="color:#fff;margin:10px 0 12px">See it before you buy.</h2>
+        <p style="color:#e0f3ea;max-width:34em;margin:0;font-size:1.05rem">Get <strong style="color:#fff">20 scored dental leads from Argentina</strong>, free — the real format, the automation-opportunity scores and the ready-to-send angles. No card, no catch.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+        <a href="https://latambusiness.gumroad.com/l/ar-dental-sample" target="_blank" rel="noopener" style="padding:16px 26px;border-radius:9px;background:#fff;color:#0a5239;font-family:var(--sans);font-weight:700;font-size:1.05rem;text-decoration:none">Get the free sample →</a>
+        <span style="font-family:var(--mono);font-size:.74rem;color:#c4f0db">20 real clinics · scored 1–5 · CSV + README · no card</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2>We do the prospecting. You do the selling.</h2>
+    <p class="lead">Three steps between raw open data and a list you can act on this afternoon.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Collect</h3>
+        <p>We pull real businesses from OpenStreetMap (ODbL) — legal to redistribute with attribution. No scraped, restricted databases.</p>
+      </div>
+      <div class="step">
+        <h3>Score</h3>
+        <p>We grade each business by automation potential, flag the manual processes we spot, and write a ready-to-send opener in the local language.</p>
+      </div>
+      <div class="step">
+        <h3>Sell</h3>
+        <p>You get a CSV ranked by opportunity. Start at the top, send the angle, close. One client pays for the list many times over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalog" style="padding-top:0">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <span class="eyebrow">Catalog</span>
+        <h2>Available now.</h2>
+      </div>
+      <p class="micro" style="margin:0">Argentina · dental · live</p>
+    </div>
+    <div class="catalog">
+
+      <a class="pcard live" href="product_dental.html">
+        <div class="top"><h3>Dental clinics</h3><span class="pill pill-live">Live</span></div>
+        <p>Dentists across LATAM, scored by automation potential. Argentina available now — 135 qualified leads with an outreach angle each.</p>
+        <span class="go">View product →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Why BUSCAR LATAM</span>
+    <h2>Not another scraped contact dump.</h2>
+    <div class="why">
+      <div class="wcard"><h3>Scored, not raw</h3><p>Generic contacts are everywhere and decay ~22%/year. Our value is the ranking and the angle — what to do with the lead, not just the lead.</p></div>
+      <div class="wcard"><h3>Legal by design</h3><p>Identity from OpenStreetMap (ODbL), redistributable with attribution. The intelligence layer is original analysis. No restricted third-party databases.</p></div>
+      <div class="wcard"><h3>Fresh on demand</h3><p>Collected when the pack is built, dated per row. You buy current data, not a stale 2-year-old export.</p></div>
+      <div class="wcard"><h3>Built to sell</h3><p>Each lead ships with a ready-to-send opener in the local language, tied to a concrete gap we found in that business.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="ctaband">
+      <span class="eyebrow" style="color:#9fd9bf">Start here</span>
+      <h2>Dental, Argentina — live now.</h2>
+      <p>The first market is ready: 135 qualified clinics, scored and verified, with an outreach angle each. From $29.</p>
+      <a class="btn btn-fill" href="product_dental.html">See the dental product →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fb"><strong style="font-family:var(--disp);font-size:1rem;color:var(--ink)">BUSCAR LATAM</strong><br>Lead intelligence for agencies & consultants.</div>
+    <div class="fb">© 2026 · Location data © OpenStreetMap (ODbL)<br>Built for people who sell to LATAM small businesses.</div>
+  </div>
+</footer>
+
+<script>
+/* Track clicks to Gumroad: free sample = Lead, paid pack = InitiateCheckout */
+document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(!window.fbq) return;
+    if(a.href.indexOf('ar-dental-sample')>-1) fbq('track','Lead');
+    else fbq('track','InitiateCheckout');
+  });
+});
+</script>
+
+</body>
+</html>
